@@ -1,0 +1,6 @@
+groq_model: llama-3.3-70b-versatile
+temperature: 0.2
+max_tokens: 2048
+top_k: 10
+max_candidates_for_llm: 80
+retry_on_parse_failure: true
